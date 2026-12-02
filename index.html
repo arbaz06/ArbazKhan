@@ -50,6 +50,28 @@
 .ak-link{display:inline-block;margin-top:18px;color:var(--color-primary,#FFAE00);font-weight:600}
 .ak-link:hover{color:#fff}
 .ak-more{margin-top:20px;opacity:.85}
+.ak-btn-row{display:flex;flex-wrap:wrap;gap:15px;align-items:center}
+.ak-cta{margin:40px auto 10px;max-width:720px;padding:40px 30px;border-radius:20px;border:1px solid rgba(255,174,0,.35);background:rgba(255,174,0,.05)}
+.ak-cta h3{margin-bottom:10px}
+.ak-cta p{margin-bottom:25px}
+.ak-resume-cta{margin-top:40px;padding:30px;border-radius:20px;border:1px solid rgba(255,174,0,.35);background:rgba(255,174,0,.05)}
+.ak-resume-cta h4{margin-bottom:10px}
+.ak-resume-cta p{margin-bottom:20px}
+.ak-form-note{margin-top:15px;font-size:14px;opacity:.85}
+.ak-form-note i{color:#25D366}
+.ak-foot-tag{margin:15px 0 5px;opacity:.85}
+.ak-foot-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;margin:20px 0}
+.ak-foot-contact a,.ak-foot-contact span{color:inherit}
+.ak-foot-contact i{color:var(--color-primary,#FFAE00);margin-right:6px}
+.ak-foot-social{display:flex;justify-content:center;gap:12px;padding:0;margin:0 0 25px;list-style:none}
+.ak-foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);color:#fff;transition:.3s}
+.ak-foot-social a:hover{background:var(--color-primary,#FFAE00);border-color:var(--color-primary,#FFAE00);color:#000}
+.ak-foot-btn{margin-bottom:25px}
+.ak-copy{margin:0;opacity:.8}
+.ak-wa-float{position:fixed;right:20px;bottom:20px;z-index:9999;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:50px;background:#25D366;color:#fff!important;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .3s}
+.ak-wa-float i{font-size:24px}
+.ak-wa-float:hover{transform:translateY(-3px)}
+@media (max-width:575px){.ak-wa-float span{display:none}.ak-wa-float{padding:14px}}
 </style>
 </head>
 
@@ -144,7 +166,7 @@
                         <div class="attr-nav attr-box">
                             <ul>
                                 <li class="button">
-                                    <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20portfolio" target="_blank">Let's Talk <i class="fas fa-comment-alt"></i></a>
+                                    <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener">Let's Talk <i class="fas fa-comment-alt"></i></a>
                                 </li>
                             </ul>
                         </div>
@@ -193,17 +215,17 @@
                             </p>
                             <div class="flex-social mt-40">
                                 <div class="button">
-                                    <a class="btn-style-regular" href="#contact"><span>Hire Me Now</span> <i class="fas fa-arrow-right"></i></a>
+                                    <a class="btn-style-regular" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27d%20like%20to%20hire%20you%20for%20a%20website%20/%20development%20project.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span>Hire Me Now</span> <i class="fab fa-whatsapp"></i></a>
                                 </div>
                                 <ul class="social-info">
                                     <li>
-                                        <a href="https://www.instagram.com/arbazkhan60156/"><i class="fab fa-instagram"></i></a>
+                                        <a href="https://www.instagram.com/arbazkhan60156/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
                                     </li>
                                     <li>
-                                        <a href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
                                     </li>
                                    <li>
-                                    <a href="https://wa.me/917319878251?text=Hello%20I%20want%20to%20connect%20with%20you" target="_blank">
+                                    <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect." target="_blank" rel="noopener">
                                         <i class="fab fa-whatsapp"></i>
                                     </a>
                                 </li>
@@ -271,7 +293,10 @@
                             My work includes a <strong>custom Elementor plugin with 67+ widgets</strong>, <strong>Shopify custom sections</strong> and storefronts, <strong>WooCommerce</strong> pricing, cart, checkout and OTP-login customisations, <strong>Laravel</strong> REST APIs and admin dashboards, and my own WordPress plugins, including an <strong>AI-powered live chat assistant</strong>. I enjoy hard debugging problems and care about clean code, performance, responsiveness and technical SEO.
                         </p>
                         
-                        <a class="btn-style-regular btn-border" href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/" target="_blank"><span>View LinkedIn</span> <i class="fas fa-arrow-right"></i></a>
+                        <div class="ak-btn-row">
+                            <a class="btn-style-regular" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener"><span>Let's Talk</span> <i class="fab fa-whatsapp"></i></a>
+                            <a class="btn-style-regular btn-border" href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/" target="_blank" rel="noopener"><span>View LinkedIn</span> <i class="fas fa-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -316,12 +341,12 @@
                 <div class="col-xl-3 col-md-6 mb-30 wow fadeInUp">
                     <div class="service-style-one-item">
                         <img src="assets/img/icon/1.png" alt="WordPress Development Icon">
-                        <h4><a href="#contact">WordPress Development</a></h4>
+                        <h4><a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20WordPress%20Development%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener">WordPress Development</a></h4>
                         <p>
                             Custom WordPress themes and plugins, Elementor custom widgets with dynamic repeater controls, ACF-driven dynamic content, shortcodes and Divi customisation. Fast, responsive, SEO-friendly sites that clients can easily manage themselves.
                         </p>
-                        <a href="#contact" class="btn-style-four">
-                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Hire Me
+                        <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20WordPress%20Development%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener" class="btn-style-four">
+                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Discuss on WhatsApp
                         </a>
                     </div>
                 </div>
@@ -331,12 +356,12 @@
                  <div class="col-xl-3 col-md-6 mb-30 active wow fadeInUp" data-wow-delay="200ms">
                     <div class="service-style-one-item active">
                         <img src="assets/img/icon/2.png" alt="E-commerce Icon">
-                        <h4><a href="#contact">Shopify &amp; WooCommerce</a></h4>
+                        <h4><a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20Shopify%20/%20WooCommerce%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener">Shopify &amp; WooCommerce</a></h4>
                         <p>
                             Shopify custom themes and Liquid sections, reusable storefront components and payment integrations. WooCommerce product variations, dynamic pricing, cart and checkout customisation, and OTP login, all built to convert.
                         </p>
-                        <a href="#contact" class="btn-style-four">
-                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Hire Me
+                        <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20Shopify%20/%20WooCommerce%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener" class="btn-style-four">
+                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Discuss on WhatsApp
                         </a>
                     </div>
                 </div>
@@ -346,12 +371,12 @@
                  <div class="col-xl-3 col-md-6 mb-30 wow fadeInUp" data-wow-delay="400ms">
                     <div class="service-style-one-item">
                         <img src="assets/img/icon/3.png" alt="Laravel Icon">
-                        <h4><a href="#contact">Laravel &amp; PHP Apps</a></h4>
+                        <h4><a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20Laravel%20/%20PHP%20app%20development%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener">Laravel &amp; PHP Apps</a></h4>
                         <p>
                             Laravel and Core PHP web applications: RESTful APIs, admin dashboards, database design, routing and business logic. Clean, maintainable backends for business tools such as accounting software and booking systems.
                         </p>
-                        <a href="#contact" class="btn-style-four">
-                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Hire Me
+                        <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20Laravel%20/%20PHP%20app%20development%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener" class="btn-style-four">
+                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Discuss on WhatsApp
                         </a>
                     </div>
                 </div>
@@ -361,12 +386,12 @@
                  <div class="col-xl-3 col-md-6 mb-30 wow fadeInUp" data-wow-delay="600ms">
                     <div class="service-style-one-item">
                         <img src="assets/img/icon/4.png" alt="API Integration Icon">
-                        <h4><a href="#contact">APIs, Speed &amp; Fixes</a></h4>
+                        <h4><a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20API%20integration%20/%20speed%20optimisation%20/%20bug%20fixing%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener">APIs, Speed &amp; Fixes</a></h4>
                         <p>
                             Third-party API and payment gateway integrations (e.g. Shopify Storefront API to Wix product sync), website speed optimisation, technical SEO, cross-browser fixes and debugging of plugin conflicts, slow queries and broken layouts.
                         </p>
-                        <a href="#contact" class="btn-style-four">
-                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Hire Me
+                        <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27m%20interested%20in%20your%20API%20integration%20/%20speed%20optimisation%20/%20bug%20fixing%20service.%20Can%20we%20discuss%20my%20project%3F" target="_blank" rel="noopener" class="btn-style-four">
+                            <div class="icon"><img src="assets/img/icon/arrow.png" alt="Arrow Icon"></div> Discuss on WhatsApp
                         </a>
                     </div>
                 </div>
@@ -708,6 +733,11 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="ak-cta text-center">
+                            <h3>Have a project like these in mind?</h3>
+                            <p>Tell me what you need and I'll reply on WhatsApp, usually within a few hours.</p>
+                            <a class="btn-style-regular" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20projects%20and%20I%20have%20a%20similar%20project%20in%20mind.%20Can%20we%20discuss%3F" target="_blank" rel="noopener"><span>Let's Talk on WhatsApp</span> <i class="fab fa-whatsapp"></i></a>
+                        </div>
                         <p class="ak-more text-center">Also worked on websites for Tradelize, Display Store, Padmavati Chemtech, Mukesh Metal India, iEdge Services, Pippenguin and Jain Lace Co.</p>
                     </div>
     
@@ -1021,6 +1051,11 @@
                             </div>
                             <!-- End Single Item -->
                         </div>
+                        <div class="ak-resume-cta">
+                            <h4>Looking for a developer for your team or project?</h4>
+                            <p>I'm open to full-time roles and freelance work in WordPress, Shopify and Laravel.</p>
+                            <a class="btn-style-regular" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20resume%20on%20your%20portfolio.%20I%27d%20like%20to%20talk%20about%20an%20opportunity." target="_blank" rel="noopener"><span>Let's Talk</span> <i class="fab fa-whatsapp"></i></a>
+                        </div>
                     </div>
                     
     
@@ -1198,7 +1233,7 @@
                     <div class="chat-card">
                         <p>Can't find what you're looking for?</p>
                         <h5>I would like to chat with you</h5>
-                        <a href="https://join.skype.com/invite/uhVuai1ydHco"><i class="fab fa-facebook-messenger"></i></a>
+                        <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20have%20a%20question%20that%20is%20not%20in%20your%20FAQ." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
                         <img src="assets/img/shape/12.png" alt="Image Not Found">
                     </div>
                 </div>
@@ -1247,7 +1282,7 @@
                                             <li>Static website development (HTML, CSS, JavaScript, Bootstrap): Starting at $70</li>
                                             <li>Laravel development for backend systems: Rates vary based on requirements</li>
                                         </ul>
-                                        Feel free to <a href="#contact">contact me</a> for more detailed pricing information based on your project needs.
+                                        Feel free to <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20could%20you%20share%20a%20price%20quote%20for%20my%20project%3F" target="_blank" rel="noopener">message me on WhatsApp</a> for more detailed pricing information based on your project needs.
                                     </p>
                                 </div>
                             </div>
@@ -1266,9 +1301,9 @@
                                         I prefer communicating through multiple channels, depending on the client’s convenience. I am available via:
                                         <ul>
                                             <li>Email: <a href="mailto:arbaz60156@gmail.com">arbaz60156@gmail.com</a></li>
-                                            <li>Phone: 7319878251</li>
+                                            <li>Phone: <a href="tel:+917319878251">+91 73198 78251</a></li>
                                             <li>Skype: <a href="https://join.skype.com/invite/uhVuai1ydHco">Join my Skype</a></li>
-                                            <li>WhatsApp: <a href="https://wa.me/917319878251" target="_blank">Chat on WhatsApp</a></li>
+                                            <li>WhatsApp: <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect." target="_blank" rel="noopener">Chat on WhatsApp</a></li>
                                             <li>LinkedIn: <a href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/" target="_blank">View my LinkedIn</a></li>
                                         </ul>
                                     </p>
@@ -1336,7 +1371,7 @@
                 <h1 class="fixed-text">Contact Me</h1>
                 <div class="row">
                     <div class="col-lg-6">
-                        <form action="assets/mail/contact.php" method="POST" class="contact-form contact-form">
+                        <form action="#" method="POST" class="contact-form" id="ak-wa-form" novalidate>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="form-group">
@@ -1362,20 +1397,21 @@
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="form-group comments">
-                                        <textarea class="form-control" id="comments" name="comments" placeholder="Tell Us About Project *"></textarea>
+                                        <textarea class="form-control" id="comments" name="comments" placeholder="Tell me about your project *"></textarea>
                                     </div>
                                 </div>
                             </div>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <button class="btn-style-regular" type="submit" name="submit" id="submit">
-                                        <span>Get in Touch</span> <i class="fas fa-arrow-right"></i>
+                                        <span>Send on WhatsApp</span> <i class="fab fa-whatsapp"></i>
                                     </button>
                                 </div>
                             </div>
                             <!-- Alert Message -->
                             <div class="col-lg-12 alert-notification">
                                 <div id="message" class="alert-msg"></div>
+                                <p class="ak-form-note"><i class="fab fa-whatsapp"></i> Your message opens in WhatsApp, ready to send. Or email <a href="mailto:arbaz60156@gmail.com">arbaz60156@gmail.com</a></p>
                             </div>
                         </form>
                     </div>
@@ -1488,13 +1524,9 @@
                 <div class="col-xl-8 offset-xl-2">
                     <div class="promo-box-items text-center">
                         <h2>Hello👋i'm available for freelance work</h2>
-                        <h4>For quick response:
-                            <a href="https://wa.me/917319878251?text=Hello%20I%20want%20to%20connect%20with%20you" target="_blank">
-                                <i class="fab fa-whatsapp"></i>
-                            </a>
-                        </i> Chat now</a></h4>
+                        <h4>For a quick response: <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chat now</a></h4>
                         <div class="button mt-40">
-                            <a class="btn-style-regular" href="#contact"><span>Hire Me Now </span> <i class="fas fa-arrow-right"></i></a>
+                            <a class="btn-style-regular" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%27d%20like%20to%20hire%20you%20for%20a%20website%20/%20development%20project.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span>Hire Me Now</span> <i class="fab fa-whatsapp"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1511,15 +1543,29 @@
             <div class="row">
                 <div class="col-lg-8 offset-lg-2">
                     <div class="footer-items text-center">
-                        <a href="#" class="footer-logot"><img src="assets/img/logo.png" alt="Image Not Found"></a>
+                        <a href="#page-top" class="footer-logot"><img src="assets/img/logo.png" alt="Arbaz Khan logo"></a>
+                        <p class="ak-foot-tag">Full Stack Developer &middot; PHP, Laravel, WordPress &amp; Shopify &middot; Noida, India</p>
                         <ul class="foter-menu">
                             <li><a href="#page-top">Home</a></li>
                             <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
                             <li><a href="#projects">Projects</a></li>
                             <li><a href="#resume">Resume</a></li>
                             <li><a href="#contact">Contact</a></li>
                         </ul>
-                        <p>Copyright &copy; 2026 Arbaz Khan. All Rights Reserved</p>
+                        <div class="ak-foot-contact">
+                            <a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +91 73198 78251</a>
+                            <a href="mailto:arbaz60156@gmail.com"><i class="fas fa-envelope"></i> arbaz60156@gmail.com</a>
+                            <span><i class="fas fa-map-marker-alt"></i> Noida, Uttar Pradesh, India</span>
+                        </div>
+                        <ul class="ak-foot-social">
+                            <li><a href="https://www.linkedin.com/in/arbaz-khan-6075b81a3/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="https://github.com/arbaz06" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                            <li><a href="https://www.instagram.com/arbazkhan60156/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20came%20across%20your%20portfolio%20and%20wanted%20to%20connect." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
+                        </ul>
+                        <a class="btn-style-regular ak-foot-btn" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener"><span>Let's Talk</span> <i class="fab fa-whatsapp"></i></a>
+                        <p class="ak-copy">Copyright &copy; 2026 Arbaz Khan. All Rights Reserved &middot; Open to full-time &amp; freelance work</p>
                     </div>
                 </div>
             </div>
@@ -1551,6 +1597,28 @@
     <script src="assets/js/jquery.circleType.js"></script>
     <script src="assets/js/typed.js"></script>
     <script src="assets/js/main.js"></script>
+
+    <!-- Floating WhatsApp button -->
+    <a class="ak-wa-float" href="https://wa.me/917319878251?text=Hi%20Arbaz%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i><span>Let's Talk</span></a>
+
+    <script>
+    // Contact form: open WhatsApp with the visitor's details pre-filled
+    document.addEventListener('submit', function (e) {
+        var form = e.target;
+        if (!form || form.id !== 'ak-wa-form') return;
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        var name = v('name'), email = v('email'), phone = v('phone'), msg = v('comments');
+        if (!msg) { var c = document.getElementById('comments'); c.focus(); c.placeholder = 'Please tell me a little about your project *'; return; }
+        var text = 'Hi Arbaz, I found you through your portfolio.\n\n' +
+            (name ? 'Name: ' + name + '\n' : '') +
+            (email ? 'Email: ' + email + '\n' : '') +
+            (phone ? 'Phone: ' + phone + '\n' : '') +
+            '\nProject details:\n' + msg;
+        window.open('https://wa.me/917319878251?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    }, true);
+    </script>
 
 </body>
 </html>
